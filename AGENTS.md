@@ -38,7 +38,7 @@ before committing so every file keeps the same formatting.
   with prerendering and avoid unguarded browser-only APIs.
 - `App` is the persistent shell: it renders the navbar, the routed page, and
   the footer. The portfolio pages (`About`, `ProfessionalExperience`,
-  `Education`, and `Contact`) are top-level routes in `app.routes.ts`,
+  `Projects`, `Education`, and `Contact`) are top-level routes in `app.routes.ts`,
   lazy-loaded with `loadComponent`.
 - Portfolio data is centralized in
   `src/app/shared/services/user-information-service.ts`. Page components
@@ -272,3 +272,18 @@ before committing so every file keeps the same formatting.
   `core/constants/site.ts` (`SITE`); the image is `public/og-image.png`
   (1200×630, dark variant of the brand). Crawlers don't run JavaScript, so
   shared links show the prerendered English metadata.
+- 2026-11-19: Added the Projects page (`projects/`), between Professional
+  Experience and Education. Projects live in
+  `UserInformationService.getProjects()` with a `PROJECT_STATUS`
+  (`core/constants/project-status.ts`); each card shows the status, the start
+  date, the license, the stack, a link to the public repository and the
+  design decisions. Freelance work stays in Professional Experience. With
+  five nav links the desktop menu needs about 935px, so `$mobile-max` / `BREAKPOINTS.isMobile` moved from 873.98px to
+  959.98px.
+- 2026-11-19: Date ranges use words instead of dashes, because the user
+  doesn't want em/en dashes in dates: "Sep 2024 to May 2026" /
+  "Sept 2024 a May 2026" and "Nov 2026 to Present" / "Nov 2026 al Presente".
+  `formatDateRange` takes the translated `COMMON.RANGE_TO` and
+  `COMMON.TO_PRESENT` labels (`DATE_RANGE_KEYS` in `DateRangeFormatter`); use
+  that service for every date range, including the Projects page and the
+  Professional Experience eyebrow ("2019 to Present").

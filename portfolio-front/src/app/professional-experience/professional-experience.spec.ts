@@ -20,8 +20,12 @@ describe('ProfessionalExperience', () => {
     }).compileComponents();
 
     const translate = TestBed.inject(TranslateService);
-    translate.setTranslation(LANGUAGE.ENGLISH, { COMMON: { PRESENT: 'Present' } });
-    translate.setTranslation(LANGUAGE.SPANISH, { COMMON: { PRESENT: 'Presente' } });
+    translate.setTranslation(LANGUAGE.ENGLISH, {
+      COMMON: { RANGE_TO: 'to', TO_PRESENT: 'to Present' },
+    });
+    translate.setTranslation(LANGUAGE.SPANISH, {
+      COMMON: { RANGE_TO: 'a', TO_PRESENT: 'al Presente' },
+    });
 
     fixture = TestBed.createComponent(ProfessionalExperience);
     component = fixture.componentInstance;
@@ -43,9 +47,9 @@ describe('ProfessionalExperience', () => {
     const [latest, , liesa] = component.entries();
 
     expect(latest.isCurrent).toBe(true);
-    expect(latest.dateRange).toBe('Sep 2026 – Present');
+    expect(latest.dateRange).toBe('Sep 2026 to Present');
     expect(liesa.isCurrent).toBe(false);
-    expect(liesa.dateRange).toBe('Sep 2024 – May 2026');
+    expect(liesa.dateRange).toBe('Sep 2024 to May 2026');
   });
 
   it('should list every teaching term and span them in the main date range', () => {
@@ -54,15 +58,15 @@ describe('ProfessionalExperience', () => {
       .find((entry) => entry.experience.company.includes(COMPANY.UNICEN))!;
 
     expect(teaching.terms.length).toBe(4);
-    expect(teaching.dateRange).toBe('Apr 2019 – Present');
+    expect(teaching.dateRange).toBe('Apr 2019 to Present');
   });
 
   it('should format dates in the active language', async () => {
     TestBed.inject(LanguageService).setLanguage(LANGUAGE.SPANISH);
     await fixture.whenStable();
 
-    expect(component.entries()[2].dateRange).toBe('Sept 2024 – May 2026');
-    expect(component.entries()[0].dateRange).toBe('Sept 2026 – Presente');
+    expect(component.entries()[2].dateRange).toBe('Sept 2024 a May 2026');
+    expect(component.entries()[0].dateRange).toBe('Sept 2026 al Presente');
   });
 
   it('should download the CV of the active language with the same file name', async () => {

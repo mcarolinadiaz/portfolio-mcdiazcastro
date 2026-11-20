@@ -1,0 +1,73 @@
+<section class="projects-page" aria-labelledby="projects-title">
+  <header class="page-heading">
+    <p class="eyebrow">{{ 'PROJECTS_PAGE.EYEBROW' | translate }}</p>
+    <h1 id="projects-title" class="page-title">{{ titleKey | translate }}</h1>
+  </header>
+
+  <ul class="project-list">
+    @for (entry of entries(); track entry.project.name) {
+      @let project = entry.project;
+      <li>
+        <article class="project" [attr.aria-labelledby]="entry.headingId">
+          <div class="project-main">
+            <ul class="tag-list">
+              <li class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                {{ 'PROJECTS_PAGE.STATUS.' + project.status | translate }}
+              </li>
+              <li class="tag tag-outline">{{ entry.period }}</li>
+              <li class="tag tag-outline">
+                {{ 'PROJECTS_PAGE.PUBLIC_CODE' | translate: { license: project.license } }}
+              </li>
+            </ul>
+
+            <h2 [id]="entry.headingId" class="project-name">{{ project.name }}</h2>
+            <p class="project-description">{{ project.description | translate }}</p>
+
+            <ul class="tag-list" [attr.aria-label]="'EXPERIENCE_PAGE.STACK' | translate">
+              @for (technology of project.stack; track technology) {
+                <li class="tag">{{ technology }}</li>
+              }
+            </ul>
+
+            <footer class="project-footer">
+              <div class="project-actions">
+                <a
+                  class="button button-primary"
+                  [href]="project.repositoryUrl"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <app-icon name="github" [size]="18"></app-icon>
+                  {{ 'PROJECTS_PAGE.VIEW_CODE' | translate }}
+                </a>
+              </div>
+              <p class="project-note">{{ 'PROJECTS_PAGE.NOT_PUBLISHED' | translate }}</p>
+            </footer>
+          </div>
+
+          <section class="project-decisions" [attr.aria-labelledby]="entry.decisionsHeadingId">
+            <h3 [id]="entry.decisionsHeadingId" class="decisions-title">
+              {{ 'PROJECTS_PAGE.DESIGN_DECISIONS' | translate }}
+            </h3>
+            <ol class="decision-list">
+              @for (
+                decision of project.designDecisions;
+                track decision.title;
+                let number = $index
+              ) {
+                <li class="decision">
+                  <span class="decision-number" aria-hidden="true">{{ number + 1 }}</span>
+                  <span class="decision-content">
+                    <strong class="decision-title">{{ decision.title | translate }}</strong>
+                    <span class="decision-text">{{ decision.text | translate }}</span>
+                  </span>
+                </li>
+              }
+            </ol>
+          </section>
+        </article>
+      </li>
+    }
+  </ul>
+</section>

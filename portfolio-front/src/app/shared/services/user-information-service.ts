@@ -10,6 +10,8 @@ import {
   SKILL_CATEGORY_ORDER,
 } from '../../core/constants/skill-categories';
 import { SkillGroup } from '../models/skill-group';
+import { Project } from '../models/project';
+import { PROJECT_STATUS } from '../../core/constants/project-status';
 
 @Service()
 export class UserInformationService {
@@ -118,6 +120,32 @@ export class UserInformationService {
     },
   ];
 
+  readonly projects: Project[] = [
+    {
+      name: 'Expense Tracker',
+      status: PROJECT_STATUS.IN_DEVELOPMENT,
+      startDate: new Date('2026-11-01'),
+      description: 'PROJECTS.EXPENSE_TRACKER.DESCRIPTION',
+      repositoryUrl: 'https://github.com/mcarolinadiaz/expense-tracker',
+      license: 'MIT',
+      stack: [
+        'Angular',
+        'TypeScript',
+        'Tailwind CSS',
+        'IndexedDB',
+        'Laravel',
+        'PHP',
+        'Vitest',
+        'Pest',
+        'GitHub Actions',
+      ],
+      designDecisions: ['PRIVACY', 'MONEY', 'PROJECTIONS', 'CURRENCIES'].map((decision) => ({
+        title: `PROJECTS.EXPENSE_TRACKER.DECISIONS.${decision}.TITLE`,
+        text: `PROJECTS.EXPENSE_TRACKER.DECISIONS.${decision}.TEXT`,
+      })),
+    },
+  ];
+
   readonly user = signal<UserInformation>({
     fullname: 'María Carolina Díaz Castro',
     name: 'Carolina',
@@ -182,6 +210,10 @@ export class UserInformationService {
 
   getProfessionalExperiences(): ProfessionalExperience[] {
     return this.professionalExperiences;
+  }
+
+  getProjects(): Project[] {
+    return this.projects;
   }
 
   getProfessionalNetworks(): ProfessionalNetwork[] {

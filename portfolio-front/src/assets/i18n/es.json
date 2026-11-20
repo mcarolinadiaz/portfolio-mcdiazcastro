@@ -2,6 +2,7 @@
   "NAV": {
     "ABOUT": "Sobre mí",
     "PROFESSIONAL_EXPERIENCE": "Experiencia profesional",
+    "PROJECTS": "Proyectos",
     "EDUCATION": "Educación",
     "KEEP_IN_TOUCH": "Contacto",
     "EN": "ING",
@@ -14,7 +15,8 @@
     "SELECTOR": "Seleccionar idioma"
   },
   "COMMON": {
-    "PRESENT": "Presente"
+    "RANGE_TO": "a",
+    "TO_PRESENT": "al Presente"
   },
   "ABOUT": {
     "GREETING_PREFIX": "Hola, soy",
@@ -54,6 +56,39 @@
     "DOWNLOAD_CV": "Descargar CV",
     "TERMS": "Períodos",
     "STACK": "Tecnologías"
+  },
+  "PROJECTS_PAGE": {
+    "EYEBROW": "Proyectos personales",
+    "STATUS": {
+      "IN_DEVELOPMENT": "En desarrollo"
+    },
+    "PUBLIC_CODE": "Código público · Licencia {{license}}",
+    "VIEW_CODE": "Ver código",
+    "NOT_PUBLISHED": "Todavía no tiene una versión publicada para probar.",
+    "DESIGN_DECISIONS": "Decisiones de diseño"
+  },
+  "PROJECTS": {
+    "EXPENSE_TRACKER": {
+      "DESCRIPTION": "Una app de finanzas personales para el día a día. Registrá tus ingresos y gastos por categoría, mirá un resumen de cada mes y proyectá cuánto van a aumentar tus gastos fijos con la inflación.",
+      "DECISIONS": {
+        "PRIVACY": {
+          "TITLE": "Tus datos nunca salen de tu dispositivo",
+          "TEXT": "Sin cuentas ni base de datos en el servidor: todo se guarda en el navegador con IndexedDB."
+        },
+        "MONEY": {
+          "TITLE": "Dinero sin punto flotante",
+          "TEXT": "Montos en centavos enteros, con BigInt en el frontend y bcmath en PHP."
+        },
+        "PROJECTIONS": {
+          "TITLE": "Proyecciones con IPC",
+          "TEXT": "Factores acumulados del INDEC, sin redondeo mes a mes."
+        },
+        "CURRENCIES": {
+          "TITLE": "Pesos y dólares por separado",
+          "TEXT": "Cada moneda tiene sus propios totales; nunca se suman ni se convierten."
+        }
+      }
+    }
   },
   "EXPERIENCE": {
     "FREELANCE_SWE": {

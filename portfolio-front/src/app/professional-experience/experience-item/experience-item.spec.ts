@@ -13,7 +13,7 @@ const ENTRY: ExperienceTimelineEntry = {
     description: 'Built things.',
     stack: ['Angular', 'TypeScript'],
   },
-  dateRange: 'Jan 2024 – Present',
+  dateRange: 'Jan 2024 to Present',
   terms: [],
   isCurrent: true,
 };
@@ -42,7 +42,7 @@ describe('ExperienceItem', () => {
     expect(element().querySelector('article h2')?.textContent).toContain('Developer');
     expect(element().querySelector('.experience-company')?.textContent).toContain('ACME');
     expect(element().querySelector('.experience-dates')?.textContent).toContain(
-      'Jan 2024 – Present',
+      'Jan 2024 to Present',
     );
     expect(element().querySelectorAll('.tag').length).toBe(2);
   });
@@ -54,7 +54,7 @@ describe('ExperienceItem', () => {
   it('should list the terms when the role has several periods', async () => {
     fixture.componentRef.setInput('entry', {
       ...ENTRY,
-      terms: ['Aug 2026 – Present', 'Apr – Sep 2019'],
+      terms: ['Aug 2026 to Present', 'Apr to Sep 2019'],
     });
     await fixture.whenStable();
 

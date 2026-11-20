@@ -1,7 +1,7 @@
 <section class="experience-page" aria-labelledby="experience-title">
   <header class="page-header">
     <div class="page-heading">
-      <p class="eyebrow">{{ firstYear }} – {{ 'COMMON.PRESENT' | translate }}</p>
+      <p class="eyebrow">{{ firstYear }} {{ toPresentKey | translate }}</p>
       <h1 id="experience-title" class="page-title">{{ titleKey | translate }}</h1>
     </div>
     <a class="button button-outline" [href]="curriculumPath()" [attr.download]="curriculumFileName">

@@ -13,6 +13,7 @@ export interface AppPageRoute extends NavigationRoute {
 export const APP_PAGE_PATHS = {
   ABOUT: '',
   PROFESSIONAL_EXPERIENCE: 'professional-experience',
+  PROJECTS: 'projects',
   EDUCATION: 'education',
   CONTACT: 'keep-in-touch',
 } as const;
@@ -30,6 +31,11 @@ export const APP_PAGE_ROUTES: readonly AppPageRoute[] = [
         (m) => m.ProfessionalExperience,
       ),
     title: getNavTranslationKey(APP_PAGE_PATHS.PROFESSIONAL_EXPERIENCE),
+  },
+  {
+    path: APP_PAGE_PATHS.PROJECTS,
+    loadComponent: () => import('../../projects/projects').then((m) => m.Projects),
+    title: getNavTranslationKey(APP_PAGE_PATHS.PROJECTS),
   },
   {
     path: APP_PAGE_PATHS.EDUCATION,

@@ -3,7 +3,7 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { APP_PAGE_PATHS } from '../core/constants/app-page-routes';
 import { CURRICULUM } from '../core/constants/curriculum';
 import { Icon } from '../shared/icon/icon';
-import { DateRangeFormatter } from '../shared/services/date-range-formatter';
+import { DATE_RANGE_KEYS, DateRangeFormatter } from '../shared/services/date-range-formatter';
 import { LanguageService } from '../shared/services/language-service';
 import { UserInformationService } from '../shared/services/user-information-service';
 import { getExperienceDateRanges, spanDateRanges } from '../shared/utils/date-range';
@@ -28,6 +28,7 @@ export class ProfessionalExperience {
     .filter(({ ranges }) => ranges.length > 0);
 
   protected readonly titleKey = getNavTranslationKey(APP_PAGE_PATHS.PROFESSIONAL_EXPERIENCE);
+  protected readonly toPresentKey = DATE_RANGE_KEYS.TO_PRESENT;
   protected readonly curriculumFileName = CURRICULUM.fileName;
   protected readonly curriculumPath = computed(
     () => CURRICULUM.paths[this.languageService.activeLanguage()],

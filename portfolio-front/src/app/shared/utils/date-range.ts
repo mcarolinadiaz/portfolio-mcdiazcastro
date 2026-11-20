@@ -6,12 +6,16 @@ const MONTH_YEAR_OPTIONS: Intl.DateTimeFormatOptions = {
   timeZone: 'UTC',
 };
 const MONTH_OPTIONS: Intl.DateTimeFormatOptions = { month: 'short', timeZone: 'UTC' };
-const RANGE_SEPARATOR = ' – ';
 const ABBREVIATION_DOT = /\./g;
 
 export interface DateRange {
   readonly startDate: Date;
   readonly endDate: Date | null;
+}
+
+export interface DateRangeLabels {
+  readonly to: string;
+  readonly toPresent: string;
 }
 
 function normalize(text: string): string {
@@ -23,10 +27,10 @@ export function formatMonthYear(date: Date, locale: string): string {
   return normalize(new Intl.DateTimeFormat(locale, MONTH_YEAR_OPTIONS).format(date));
 }
 
-export function formatDateRange(range: DateRange, locale: string, presentLabel: string): string {
+export function formatDateRange(range: DateRange, locale: string, labels: DateRangeLabels): string {
   const { startDate, endDate } = range;
   if (endDate === null) {
-    return `${formatMonthYear(startDate, locale)}${RANGE_SEPARATOR}${presentLabel}`;
+    return `${formatMonthYear(startDate, locale)} ${labels.toPresent}`;
   }
   const isSameYear = startDate.getUTCFullYear() === endDate.getUTCFullYear();
   if (isSameYear && startDate.getUTCMonth() === endDate.getUTCMonth()) {
@@ -35,7 +39,7 @@ export function formatDateRange(range: DateRange, locale: string, presentLabel: 
   const start = isSameYear
     ? normalize(new Intl.DateTimeFormat(locale, MONTH_OPTIONS).format(startDate))
     : formatMonthYear(startDate, locale);
-  return `${start}${RANGE_SEPARATOR}${formatMonthYear(endDate, locale)}`;
+  return `${start} ${labels.to} ${formatMonthYear(endDate, locale)}`;
 }
 
 export function getExperienceDateRanges(experience: ProfessionalExperience): DateRange[] {

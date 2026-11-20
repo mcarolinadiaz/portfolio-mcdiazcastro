@@ -17,11 +17,16 @@ describe('Education', () => {
       ],
     }).compileComponents();
 
-    TestBed.inject(TranslateService).setTranslation(LANGUAGE.ENGLISH, {
+    const translate = TestBed.inject(TranslateService);
+    translate.setTranslation(LANGUAGE.ENGLISH, {
+      COMMON: { RANGE_TO: 'to', TO_PRESENT: 'to Present' },
       CERTIFICATIONS_INFO: {
         SOLVD: { DESCRIPTION: 'Line one.\nLine two.' },
         CACIC: { DESCRIPTION: '' },
       },
+    });
+    translate.setTranslation(LANGUAGE.SPANISH, {
+      COMMON: { RANGE_TO: 'a', TO_PRESENT: 'al Presente' },
     });
 
     fixture = TestBed.createComponent(Education);
@@ -35,7 +40,7 @@ describe('Education', () => {
 
   it('should render one h1 and the degree period', () => {
     expect(element().querySelectorAll('h1').length).toBe(1);
-    expect(component.degreePeriod()).toBe('Mar 2015 – Jul 2026');
+    expect(component.degreePeriod()).toBe('Mar 2015 to Jul 2026');
   });
 
   it('should render one article per certification with its period', () => {
@@ -43,7 +48,7 @@ describe('Education', () => {
 
     expect(element().querySelectorAll('article.certification').length).toBe(certifications.length);
     expect(component.certifications().map((item) => item.period)).toEqual([
-      'Dec 2022 – Feb 2023',
+      'Dec 2022 to Feb 2023',
       'Oct 2021',
       'Oct 2018',
       'Oct 2017',
@@ -70,6 +75,6 @@ describe('Education', () => {
     TestBed.inject(LanguageService).setLanguage(LANGUAGE.SPANISH);
     await fixture.whenStable();
 
-    expect(component.certifications()[0].period).toBe('Dic 2022 – Feb 2023');
+    expect(component.certifications()[0].period).toBe('Dic 2022 a Feb 2023');
   });
 });

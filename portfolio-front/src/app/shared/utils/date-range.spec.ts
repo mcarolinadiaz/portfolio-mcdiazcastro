@@ -3,6 +3,8 @@ import { LANGUAGE, LANGUAGE_LOCALE } from '../services/language-service';
 
 const EN = LANGUAGE_LOCALE[LANGUAGE.ENGLISH];
 const ES = LANGUAGE_LOCALE[LANGUAGE.SPANISH];
+const EN_LABELS = { to: 'to', toPresent: 'to Present' };
+const ES_LABELS = { to: 'a', toPresent: 'al Presente' };
 
 describe('date-range utils', () => {
   it('should format month and year in each language, capitalized', () => {
@@ -14,10 +16,10 @@ describe('date-range utils', () => {
     expect(formatMonthYear(new Date('2024-01-01'), EN)).toBe('Jan 2024');
   });
 
-  it('should render an open-ended range with the present label', () => {
+  it('should render an open-ended range up to the present without dashes', () => {
     expect(
-      formatDateRange({ startDate: new Date('2026-08-01'), endDate: null }, EN, 'Present'),
-    ).toBe('Aug 2026 – Present');
+      formatDateRange({ startDate: new Date('2026-08-01'), endDate: null }, EN, EN_LABELS),
+    ).toBe('Aug 2026 to Present');
   });
 
   it('should omit the start year when both dates are in the same year', () => {
@@ -25,9 +27,9 @@ describe('date-range utils', () => {
       formatDateRange(
         { startDate: new Date('2024-01-01'), endDate: new Date('2024-09-30') },
         EN,
-        'Present',
+        EN_LABELS,
       ),
-    ).toBe('Jan – Sep 2024');
+    ).toBe('Jan to Sep 2024');
   });
 
   it('should show a single month when both dates are in the same month', () => {
@@ -35,7 +37,7 @@ describe('date-range utils', () => {
       formatDateRange(
         { startDate: new Date('2021-10-01'), endDate: new Date('2021-10-31') },
         ES,
-        'Presente',
+        ES_LABELS,
       ),
     ).toBe('Oct 2021');
   });
@@ -45,9 +47,9 @@ describe('date-range utils', () => {
       formatDateRange(
         { startDate: new Date('2024-09-01'), endDate: new Date('2026-05-31') },
         ES,
-        'Presente',
+        ES_LABELS,
       ),
-    ).toBe('Sept 2024 – May 2026');
+    ).toBe('Sept 2024 a May 2026');
   });
 
   it('should span several ranges and stay open-ended if any of them is', () => {

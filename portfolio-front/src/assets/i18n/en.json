@@ -2,6 +2,7 @@
   "NAV": {
     "ABOUT": "About me",
     "PROFESSIONAL_EXPERIENCE": "Professional Experience",
+    "PROJECTS": "Projects",
     "EDUCATION": "Education",
     "KEEP_IN_TOUCH": "Keep in Touch",
     "EN": "EN",
@@ -14,7 +15,8 @@
     "SELECTOR": "Select language"
   },
   "COMMON": {
-    "PRESENT": "Present"
+    "RANGE_TO": "to",
+    "TO_PRESENT": "to Present"
   },
   "ABOUT": {
     "GREETING_PREFIX": "Hi, I'm",
@@ -54,6 +56,39 @@
     "DOWNLOAD_CV": "Download CV",
     "TERMS": "Terms",
     "STACK": "Technologies"
+  },
+  "PROJECTS_PAGE": {
+    "EYEBROW": "Personal projects",
+    "STATUS": {
+      "IN_DEVELOPMENT": "In development"
+    },
+    "PUBLIC_CODE": "Public code · {{license}} license",
+    "VIEW_CODE": "View code",
+    "NOT_PUBLISHED": "There's no published version to try yet.",
+    "DESIGN_DECISIONS": "Design decisions"
+  },
+  "PROJECTS": {
+    "EXPENSE_TRACKER": {
+      "DESCRIPTION": "A personal finance app for everyday use. Record your income and expenses by category, see a summary of each month, and project how much your fixed costs will rise with inflation.",
+      "DECISIONS": {
+        "PRIVACY": {
+          "TITLE": "Your data never leaves your device",
+          "TEXT": "No accounts and no server-side database: everything is stored in the browser, in IndexedDB."
+        },
+        "MONEY": {
+          "TITLE": "Money without floating-point numbers",
+          "TEXT": "Amounts are integer cents, with BigInt in the frontend and bcmath in PHP."
+        },
+        "PROJECTIONS": {
+          "TITLE": "Inflation (IPC) projections",
+          "TEXT": "Cumulative INDEC factors, without rounding month by month."
+        },
+        "CURRENCIES": {
+          "TITLE": "Pesos and dollars kept apart",
+          "TEXT": "Each currency has its own totals; they are never added together or converted."
+        }
+      }
+    }
   },
   "EXPERIENCE": {
     "FREELANCE_SWE": {

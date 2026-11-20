@@ -16,8 +16,9 @@ Please, feel free to reach out to me through my social networks:
 
 1. **About me** — Introduction, location, work authorization, languages and bio.
 2. **Professional Experience** — Timeline of every role with its period and technologies, plus a button to download the CV (English or Spanish, following the site language).
-3. **Education** — Degree and thesis, certifications, technical skills grouped by area, and languages.
-4. **Keep in Touch** — LinkedIn, GitHub and e-mail.
+3. **Projects** — Personal projects with their status, stack, design decisions and a link to the code.
+4. **Education** — Degree and thesis, certifications, technical skills grouped by area, and languages.
+5. **Keep in Touch** — LinkedIn, GitHub and e-mail.
 
 The whole site is available in **English and Spanish**, works on desktop and mobile, and the footer links to a preview of the previous version.
 
@@ -41,8 +42,8 @@ portfolio-mcdiazcastro/
     ├── public/               # favicon, share image and CVs (cv/en, cv/es)
     └── src/
         ├── app/
-        │   ├── about/  professional-experience/  education/  contact/   # pages
-        │   ├── navbar/  footer/                                          # app shell
+        │   ├── about/  professional-experience/  projects/  education/  contact/   # pages
+        │   ├── navbar/  footer/                                                    # app shell
         │   ├── core/constants/   # routes, breakpoints, site URL, CV, skill categories
         │   └── shared/           # reusable components, services, models, pipes, utils
         ├── assets/               # translations and v1 screenshots
@@ -94,3 +95,7 @@ Both projects use `portfolio-front` as root directory and `dist/portfolio-front/
 ## Contributing
 
 Project conventions (code style, structure, accessibility and design decisions) are documented in [AGENTS.md](AGENTS.md). Please read it before making changes.
+
+## License
+
+The source code is licensed under the [MIT License](LICENSE). Personal content (texts about me, the CVs, images and brand assets) is not covered by it and remains all rights reserved; see [LICENSE](LICENSE) for the full list.

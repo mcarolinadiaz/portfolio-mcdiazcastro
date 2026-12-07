@@ -33,7 +33,7 @@ describe('UserInformationService', () => {
     expect(service.getCertifications()[0].position).toBe('CERTIFICATIONS_INFO.SOLVD.POSITION');
   });
 
-  it('should return unique technical skills in experience order', () => {
+  it('should return unique technical skills in experience and project order', () => {
     expect(service.getTechnicalSkills()).toEqual([
       'PHP',
       'Laravel',
@@ -57,6 +57,16 @@ describe('UserInformationService', () => {
       'Python',
       'Yolov3',
       'TensorFlow',
+      'Next.js',
+      'React',
+      'Supabase',
+      'PostgreSQL',
+      'Tailwind CSS',
+      'Zod',
+      'Vitest',
+      'IndexedDB',
+      'Pest',
+      'GitHub Actions',
       'Claude',
       'Github Copilot',
       'Opencode',

@@ -245,16 +245,9 @@ export class UserInformationService {
   }
 
   getTechnicalSkills(): string[] {
-    let stack: string[] = [];
-    this.professionalExperiences.forEach((experience) => {
-      experience.stack.forEach((skill) => {
-        if (!stack.includes(skill)) {
-          stack.push(skill);
-        }
-      });
-    });
-    stack.push('Claude', 'Github Copilot', 'Opencode');
-    return stack;
+    const stacks = [...this.professionalExperiences, ...this.projects].map((item) => item.stack);
+    const skills = new Set(stacks.flat());
+    return [...skills, 'Claude', 'Github Copilot', 'Opencode'];
   }
 
   getTechnicalSkillGroups(): SkillGroup[] {

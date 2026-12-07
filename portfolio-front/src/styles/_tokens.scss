@@ -14,6 +14,9 @@ $indigo-border: #5c6178;
 $mist: #c9d1dc;
 $rose-on-dark: #ff8a98;
 $rose-tint: #fde8eb;
+$forest-green: #2b8a4e;
+$forest-green-dark: #1a6b3c;
+$mint-tint: #e2f4e8;
 
 $font-family-body:
   'Inter',
@@ -46,6 +49,10 @@ $font-family-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
   --color-accent-on-dark: #{$rose-on-dark};
   --color-accent-subtle: #{$rose-tint};
   --color-accent-strong: #{$flag-red-dark};
+
+  --color-success: #{$forest-green};
+  --color-success-subtle: #{$mint-tint};
+  --color-success-strong: #{$forest-green-dark};
 
   --color-border: #{$mist};
   --color-border-on-dark: #{$indigo-border};

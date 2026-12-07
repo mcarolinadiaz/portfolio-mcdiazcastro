@@ -49,17 +49,29 @@
   gap: var(--space-2);
   padding: 6px var(--space-3);
   border-radius: var(--radius-pill);
-  background: var(--color-accent-subtle);
-  color: var(--color-accent-strong);
+  background: var(--status-background);
+  color: var(--status-text);
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-semibold);
+}
+
+.status-in-development {
+  --status-background: var(--color-accent-subtle);
+  --status-text: var(--color-accent-strong);
+  --status-dot: var(--color-accent);
+}
+
+.status-finished {
+  --status-background: var(--color-success-subtle);
+  --status-text: var(--color-success-strong);
+  --status-dot: var(--color-success);
 }
 
 .status-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--color-accent);
+  background: var(--status-dot);
 }
 
 .project-name {

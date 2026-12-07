@@ -73,6 +73,14 @@ describe('Projects', () => {
     expect(links).toEqual([project.demoUrl, project.repositoryUrl]);
   });
 
+  it('should color the status badge by status', () => {
+    const badgeClasses = (status: ProjectStatus) =>
+      projectArticle(status).querySelector('.status-badge')!.classList;
+
+    expect(badgeClasses(PROJECT_STATUS.FINISHED)).toContain('status-finished');
+    expect(badgeClasses(PROJECT_STATUS.IN_DEVELOPMENT)).toContain('status-in-development');
+  });
+
   it('should format the start date in the active language', async () => {
     TestBed.inject(LanguageService).setLanguage(LANGUAGE.SPANISH);
     await fixture.whenStable();

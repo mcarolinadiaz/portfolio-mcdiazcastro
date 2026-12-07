@@ -11,7 +11,7 @@
         <article class="project" [attr.aria-labelledby]="entry.headingId">
           <div class="project-main">
             <ul class="tag-list">
-              <li class="status-badge">
+              <li class="status-badge" [class]="entry.statusClass">
                 <span class="status-dot" aria-hidden="true"></span>
                 {{ 'PROJECTS_PAGE.STATUS.' + project.status | translate }}
               </li>

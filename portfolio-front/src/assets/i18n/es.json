@@ -60,14 +60,38 @@
   "PROJECTS_PAGE": {
     "EYEBROW": "Proyectos personales",
     "STATUS": {
-      "IN_DEVELOPMENT": "En desarrollo"
+      "IN_DEVELOPMENT": "En desarrollo",
+      "FINISHED": "Finalizado"
     },
     "PUBLIC_CODE": "Código público",
     "VIEW_CODE": "Ver código",
+    "VIEW_DEMO": "Ver demo",
+    "DEMO_PASSWORD": "La contraseña de la demo está disponible a pedido.",
     "NOT_PUBLISHED": "Todavía no tiene una versión publicada para probar.",
     "DESIGN_DECISIONS": "Decisiones de diseño"
   },
   "PROJECTS": {
+    "ROOMS": {
+      "DESCRIPTION": "Aplicación web multiempresa para reservar salas de reuniones. Varias empresas comparten la misma base de datos, pero cada una ve solo sus salas, sus personas y sus reservas. El aislamiento lo garantiza la base de datos con Row Level Security, no solo la interfaz.",
+      "DECISIONS": {
+        "ISOLATION": {
+          "TITLE": "Aislamiento entre empresas",
+          "TEXT": "Row Level Security en todas las tablas. Las FK compuestas (id, company_id) impiden reservar una sala o asignar una persona de otra empresa."
+        },
+        "OVERLAPS": {
+          "TITLE": "Sin conflictos de horario",
+          "TEXT": "Restricción EXCLUDE con un índice GiST sobre sala y horario de las reservas activas. Rechaza solapamientos incluso con dos pedidos simultáneos."
+        },
+        "CSV_IMPORT": {
+          "TITLE": "Carga masiva atómica por CSV",
+          "TEXT": "Valida todas las filas y las inserta en una sola transacción: si una fila tiene errores, no se guarda ninguna y se informan todos los errores con su número de fila."
+        },
+        "REPORT": {
+          "TITLE": "Reporte de ocupación anónimo",
+          "TEXT": "Agrupa las áreas con menos de 5 personas en «Otras áreas», así no se puede identificar a nadie."
+        }
+      }
+    },
     "EXPENSE_TRACKER": {
       "DESCRIPTION": "Una app de finanzas personales para el día a día. Registrá tus ingresos y gastos por categoría, mirá un resumen de cada mes y proyectá cuánto van a aumentar tus gastos fijos con la inflación.",
       "DECISIONS": {

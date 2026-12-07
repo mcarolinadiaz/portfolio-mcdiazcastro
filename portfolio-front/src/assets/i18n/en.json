@@ -60,14 +60,38 @@
   "PROJECTS_PAGE": {
     "EYEBROW": "Personal projects",
     "STATUS": {
-      "IN_DEVELOPMENT": "In development"
+      "IN_DEVELOPMENT": "In development",
+      "FINISHED": "Finished"
     },
     "PUBLIC_CODE": "Public code",
     "VIEW_CODE": "View code",
+    "VIEW_DEMO": "View demo",
+    "DEMO_PASSWORD": "The demo password is available on request.",
     "NOT_PUBLISHED": "There's no published version to try yet.",
     "DESIGN_DECISIONS": "Design decisions"
   },
   "PROJECTS": {
+    "ROOMS": {
+      "DESCRIPTION": "A multi-company web app for booking meeting rooms. Several companies share the same database, but each one only sees its own rooms, people and bookings. Isolation is guaranteed by the database with Row Level Security, not just by the interface.",
+      "DECISIONS": {
+        "ISOLATION": {
+          "TITLE": "Isolation between companies",
+          "TEXT": "Row Level Security on every table. Composite foreign keys (id, company_id) prevent booking a room or assigning a person from another company."
+        },
+        "OVERLAPS": {
+          "TITLE": "No scheduling conflicts",
+          "TEXT": "An EXCLUDE constraint with a GiST index on the room and time of active bookings. It rejects overlaps even with two simultaneous requests."
+        },
+        "CSV_IMPORT": {
+          "TITLE": "Atomic bulk upload via CSV",
+          "TEXT": "Validates every row and inserts them in a single transaction: if one row has errors, none are saved and every error is reported with its row number."
+        },
+        "REPORT": {
+          "TITLE": "Anonymous occupancy report",
+          "TEXT": "Areas with fewer than 5 people are grouped into \"Other areas\", so nobody can be identified."
+        }
+      }
+    },
     "EXPENSE_TRACKER": {
       "DESCRIPTION": "A personal finance app for everyday use. Record your income and expenses by category, see a summary of each month, and project how much your fixed costs will rise with inflation.",
       "DECISIONS": {

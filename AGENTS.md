@@ -287,3 +287,10 @@ before committing so every file keeps the same formatting.
   `COMMON.TO_PRESENT` labels (`DATE_RANGE_KEYS` in `DateRangeFormatter`); use
   that service for every date range, including the Projects page and the
   Professional Experience eyebrow ("2019 to Present").
+- 2026-12-07: Added Multi-Company Room to Projects as the first
+  `PROJECT_STATUS.FINISHED` project. Projects have an `endDate` (`null` while
+  in development) and an optional `demoUrl`: with a demo, the card shows
+  "View demo" as the primary button, "View code" as outline and the note that
+  the demo password is available on request; without one, "View code" is
+  primary and the note says there's no published version yet. Projects are
+  listed newest first.

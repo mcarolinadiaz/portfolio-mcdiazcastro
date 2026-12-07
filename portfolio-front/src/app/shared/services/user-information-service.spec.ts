@@ -33,11 +33,10 @@ describe('UserInformationService', () => {
     expect(service.getCertifications()[0].position).toBe('CERTIFICATIONS_INFO.SOLVD.POSITION');
   });
 
-  it('should return unique technical skills in experience and project order', () => {
+  it('should return unique technical skills in experience, project, education and certification order', () => {
     expect(service.getTechnicalSkills()).toEqual([
       'PHP',
       'Laravel',
-      'Zend Framework',
       'MariaDB',
       'HTML',
       'JavaScript',
@@ -50,12 +49,14 @@ describe('UserInformationService', () => {
       'Odoo',
       'Magento 2',
       'LESS',
+      'Bootstrap',
       'WordPress',
+      'AWS',
       'PL/SQL',
       'JSP',
       'Azure',
       'Python',
-      'Yolov3',
+      'YOLOv3',
       'TensorFlow',
       'Next.js',
       'React',
@@ -67,8 +68,17 @@ describe('UserInformationService', () => {
       'IndexedDB',
       'Pest',
       'GitHub Actions',
+      'Java',
+      'Maven',
+      'Spring Boot',
+      'Docker',
+      'TestNG',
+      'MySQL',
+      'SQL',
+      'Redux',
+      'Git',
       'Claude',
-      'Github Copilot',
+      'GitHub Copilot',
       'Opencode',
     ]);
   });

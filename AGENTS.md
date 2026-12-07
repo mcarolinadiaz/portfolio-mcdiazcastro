@@ -303,3 +303,9 @@ before committing so every file keeps the same formatting.
   `STATUS_BADGE_CLASS` in `projects.ts`: "In development" keeps the red accent
   and "Finished" uses the green `--color-success*` tokens (text 5.7:1 on its
   tint). Add an entry there when a new `PROJECT_STATUS` is added.
+- 2026-12-07: The portfolio's technical skills match the CV's TECHNICAL SKILLS.
+  `getTechnicalSkills()` also reads the stacks of the degree (thesis) and the
+  certifications (Solvd), which aren't rendered as chips, and appends
+  `GENERAL_SKILLS` for skills not tied to one entry (SQL, Redux, Git and the
+  AI tools). Experience texts follow the CV wording; Zend Framework was
+  dropped because the CV no longer lists it.

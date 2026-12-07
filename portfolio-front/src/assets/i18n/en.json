@@ -49,8 +49,8 @@
     }
   },
   "EDUCATION_DEGREE": {
-    "POSITION": "Software Engineering",
-    "DESCRIPTION": "Dissertation: Bad Smell Detection in Microservices-based Applications - Technologies: Java, Maven, Spring Boot, Docker. This work presents a process for the analysis and detection of the Shared Library (SL) smell, which occurs when multiple microservices depend on the same library, using the static analysis tool MSANose combined with Artificial Intelligence (AI) techniques."
+    "POSITION": "Bachelor's Degree in Software Engineering",
+    "DESCRIPTION": "Thesis: Bad Smell Detection in Microservices-Based Applications. Technologies: Java, Maven, Spring Boot, Docker. This work presents a process for the analysis and detection of the Shared Library smell, which occurs when multiple microservices depend on the same library, using the static analysis tool MSANose combined with AI techniques."
   },
   "EXPERIENCE_PAGE": {
     "DOWNLOAD_CV": "Download CV",
@@ -117,15 +117,15 @@
   "EXPERIENCE": {
     "FREELANCE_SWE": {
       "POSITION": "Software Engineer",
-      "DESCRIPTION": "Develop and maintain application platforms for Escuela de Natha Yoga (Natha Yoga School) using Laravel, Zend Framework and PHP. Utilized Opencode (spec development) and Copilot to accelerate feature development."
+      "DESCRIPTION": "Develop and maintain the web platforms of Escuela de Natha Yoga using Laravel, PHP and MariaDB. Use Claude, GitHub Copilot and Opencode to accelerate feature development."
     },
     "UNICEN_TA": {
       "POSITION": "Graduate Teaching Assistant",
       "DESCRIPTION": "I taught several different courses over the years at university. My current teaching role is for one of the last courses in the program, called \u201cCompiladores e int\u00e9rpretes 1\u201d (\u201cCompilers and interpreters 1\u201d)."
     },
     "LIESA": {
-      "POSITION": "Software Developer",
-      "DESCRIPTION": "Developed UI component library follows a Figma design. Used Bootstrap v5 for utility classes and LESS. Developed and maintained applications using Angular v18 (HTML, SCSS, TypeScript), Odoo, Magento 2, PHP, JavaScript, .NET (C#) for an electrical distribution products. Utilized Copilot and Claude AI tools to accelerate development and refactoring process."
+      "POSITION": "Software Developer and Front-End Manager",
+      "DESCRIPTION": "Built a UI component library from Figma designs using Bootstrap 5 utility classes and LESS. Developed and maintained applications with Angular 18 (TypeScript, HTML, SCSS), Odoo, Magento 2, PHP, .NET and C# for an electrical products distribution company. Participated in every stage of the product lifecycle, from ideation to continuous improvement. Used GitHub Copilot and Claude to speed up development and refactoring."
     },
     "HMS": {
       "POSITION": "Software Developer",
@@ -137,15 +137,15 @@
     },
     "EDSA": {
       "POSITION": "Software Developer",
-      "DESCRIPTION": "Worked on support and maintenance using PL/SQL, JavaScript, and JSP and developed frontend features using Angular v15 for a private health insurance in a software factory company."
+      "DESCRIPTION": "Provided support and maintenance using PL/SQL, JavaScript, JSP and Azure, and developed front-end features with Angular 15 for a private health insurance client at a software factory."
     },
     "PLADEMA_FRONTEND": {
       "POSITION": "Front-End Developer",
-      "DESCRIPTION": "Developed and maintabled user interfaces using Angular v11 (HTML, SCSS, TypeScript) for urban video surveillance system platform in Tandil."
+      "DESCRIPTION": "Developed and maintained user interfaces using Angular v11 (HTML, SCSS, TypeScript) for urban video surveillance system platform in Tandil."
     },
     "PLADEMA_INTERN": {
       "POSITION": "Intern",
-      "DESCRIPTION": "Test and analysis of AI platforms (YOLOv3) using Python."
+      "DESCRIPTION": "Tested and analyzed AI models such as YOLOv3 using Python."
     }
   },
   "CERTIFICATIONS_INFO": {
@@ -155,7 +155,7 @@
     },
     "JAIIO": {
       "POSITION": "1st Prize - Analysis and Design of Algorithms for Video Synopsis",
-      "DESCRIPTION": "Presented an application to do a security video synopsis from 60 to 8 minutes."
+      "DESCRIPTION": "Built an application that condenses 60 minutes of security footage into an 8-minute synopsis."
     },
     "CACIC": {
       "POSITION": "OWL Ontologies Course",

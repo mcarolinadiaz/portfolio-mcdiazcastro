@@ -13,6 +13,15 @@ import { SkillGroup } from '../models/skill-group';
 import { Project } from '../models/project';
 import { PROJECT_STATUS } from '../../core/constants/project-status';
 
+const GENERAL_SKILLS: readonly string[] = [
+  'SQL',
+  'Redux',
+  'Git',
+  'Claude',
+  'GitHub Copilot',
+  'Opencode',
+];
+
 @Service()
 export class UserInformationService {
   readonly languages: Language[] = [
@@ -27,7 +36,7 @@ export class UserInformationService {
       startDate: new Date('2026-09-01'),
       endDate: null,
       description: 'EXPERIENCE.FREELANCE_SWE.DESCRIPTION',
-      stack: ['PHP', 'Laravel', 'Zend Framework', 'MariaDB', 'HTML', 'JavaScript', 'CSS'],
+      stack: ['PHP', 'Laravel', 'MariaDB', 'HTML', 'JavaScript', 'CSS'],
     },
     {
       company: COMPANY.UNICEN,
@@ -58,6 +67,7 @@ export class UserInformationService {
         'PHP',
         'JavaScript',
         'LESS',
+        'Bootstrap',
       ],
     },
     {
@@ -74,7 +84,7 @@ export class UserInformationService {
       startDate: new Date('2022-03-01'),
       endDate: new Date('2023-01-31'),
       description: 'EXPERIENCE.FREELANCE_FRONTEND.DESCRIPTION',
-      stack: ['Angular', 'WordPress', 'PHP', 'JavaScript', 'SCSS'],
+      stack: ['Angular', 'WordPress', 'PHP', 'JavaScript', 'SCSS', 'AWS'],
     },
     {
       company: 'EDSA',
@@ -98,7 +108,7 @@ export class UserInformationService {
       startDate: new Date('2019-08-01'),
       endDate: new Date('2020-08-31'),
       description: 'EXPERIENCE.PLADEMA_INTERN.DESCRIPTION',
-      stack: ['Python', 'Yolov3', 'TensorFlow', 'JavaScript'],
+      stack: ['Python', 'YOLOv3', 'TensorFlow', 'JavaScript'],
     },
   ];
 
@@ -190,7 +200,7 @@ export class UserInformationService {
     startDate: new Date('2015-03-01'),
     endDate: new Date('2026-07-01'),
     description: 'EDUCATION_DEGREE.DESCRIPTION',
-    stack: [],
+    stack: ['Java', 'Maven', 'Spring Boot', 'Docker'],
   });
 
   readonly certifications = signal<ProfessionalExperience[]>([
@@ -200,7 +210,7 @@ export class UserInformationService {
       startDate: new Date('2022-12-01'),
       endDate: new Date('2023-02-28'),
       description: 'CERTIFICATIONS_INFO.SOLVD.DESCRIPTION',
-      stack: [],
+      stack: ['Java', 'TestNG', 'MySQL'],
     },
     {
       company: 'JAIIO 49 (EST Contest)',
@@ -245,9 +255,13 @@ export class UserInformationService {
   }
 
   getTechnicalSkills(): string[] {
-    const stacks = [...this.professionalExperiences, ...this.projects].map((item) => item.stack);
-    const skills = new Set(stacks.flat());
-    return [...skills, 'Claude', 'Github Copilot', 'Opencode'];
+    const stacks = [
+      ...this.professionalExperiences,
+      ...this.projects,
+      this.education(),
+      ...this.certifications(),
+    ].map((item) => item.stack);
+    return [...new Set([...stacks.flat(), ...GENERAL_SKILLS])];
   }
 
   getTechnicalSkillGroups(): SkillGroup[] {

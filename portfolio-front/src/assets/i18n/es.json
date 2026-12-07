@@ -117,15 +117,15 @@
   "EXPERIENCE": {
     "FREELANCE_SWE": {
       "POSITION": "Ingeniera de sistemas",
-      "DESCRIPTION": "Desarrollo y mantenimiento de plataformas de aplicaciones para la Escuela de Natha Yoga utilizando Laravel, Zend Framework y PHP. Utilic\u00e9 Opencode (desarrollo basado en especificaciones) y Copilot para acelerar el desarrollo de funcionalidades."
+      "DESCRIPTION": "Desarrollo y mantenimiento de las plataformas web de la Escuela de Natha Yoga utilizando Laravel, PHP y MariaDB. Utilizo Claude, GitHub Copilot y Opencode para acelerar el desarrollo de funcionalidades."
     },
     "UNICEN_TA": {
       "POSITION": "Ayudante de c\u00e1tedra graduada",
       "DESCRIPTION": "A lo largo de los a\u00f1os dict\u00e9 varias materias distintas en la universidad. Mi rol docente actual es en una de las \u00faltimas materias de la carrera, llamada \u201cCompiladores e int\u00e9rpretes 1\u201d."
     },
     "LIESA": {
-      "POSITION": "Desarrolladora de software",
-      "DESCRIPTION": "Desarroll\u00e9 una librer\u00eda de componentes de interfaz siguiendo un dise\u00f1o de Figma. Utilic\u00e9 Bootstrap v5 para clases de utilidad y LESS. Desarroll\u00e9 y mantuve aplicaciones usando Angular v18 (HTML, SCSS, TypeScript), Odoo, Magento 2, PHP, JavaScript y .NET (C#) para una empresa de productos de distribuci\u00f3n el\u00e9ctrica. Utilic\u00e9 las herramientas de IA Copilot y Claude para acelerar el desarrollo y el proceso de refactorizaci\u00f3n."
+      "POSITION": "Desarrolladora de software y responsable de Front-End",
+      "DESCRIPTION": "Desarroll\u00e9 una librer\u00eda de componentes de interfaz siguiendo un dise\u00f1o de Figma. Utilic\u00e9 Bootstrap v5 para clases de utilidad y LESS. Desarroll\u00e9 y mantuve aplicaciones usando Angular v18 (HTML, SCSS, TypeScript), Odoo, Magento 2, PHP, JavaScript y .NET (C#) para una empresa de productos de distribuci\u00f3n el\u00e9ctrica. Particip\u00e9 en todas las etapas del ciclo de vida del producto, desde la ideaci\u00f3n hasta la mejora continua. Utilic\u00e9 las herramientas de IA GitHub Copilot y Claude para acelerar el desarrollo y el proceso de refactorizaci\u00f3n."
     },
     "HMS": {
       "POSITION": "Desarrolladora de software",
@@ -137,7 +137,7 @@
     },
     "EDSA": {
       "POSITION": "Desarrolladora de software",
-      "DESCRIPTION": "Trabaj\u00e9 en soporte y mantenimiento usando PL/SQL, JavaScript y JSP, y desarroll\u00e9 funcionalidades de frontend usando Angular v15 para una obra social privada, en una empresa f\u00e1brica de software."
+      "DESCRIPTION": "Trabaj\u00e9 en soporte y mantenimiento usando PL/SQL, JavaScript, JSP y Azure, y desarroll\u00e9 funcionalidades de frontend usando Angular v15 para una obra social privada, en una empresa f\u00e1brica de software."
     },
     "PLADEMA_FRONTEND": {
       "POSITION": "Desarrolladora Front-End",
@@ -145,7 +145,7 @@
     },
     "PLADEMA_INTERN": {
       "POSITION": "Pasante",
-      "DESCRIPTION": "Pruebas y an\u00e1lisis de plataformas de IA (YOLOv3) usando Python."
+      "DESCRIPTION": "Prob\u00e9 y analic\u00e9 modelos de IA como YOLOv3 usando Python."
     }
   },
   "CERTIFICATIONS_INFO": {
@@ -155,7 +155,7 @@
     },
     "JAIIO": {
       "POSITION": "1er Premio - An\u00e1lisis y Dise\u00f1o de Algoritmos para Video Synopsis",
-      "DESCRIPTION": "Present\u00e9 una aplicaci\u00f3n para generar un resumen (synopsis) de video de seguridad, reduci\u00e9ndolo de 60 a 8 minutos."
+      "DESCRIPTION": "Desarroll\u00e9 una aplicaci\u00f3n que condensa 60 minutos de video de seguridad en un resumen (synopsis) de 8 minutos."
     },
     "CACIC": {
       "POSITION": "Curso de Ontolog\u00edas OWL",

@@ -122,11 +122,36 @@ export class UserInformationService {
 
   readonly projects: Project[] = [
     {
+      name: 'Multi-Company Room',
+      status: PROJECT_STATUS.FINISHED,
+      startDate: new Date('2026-12-01'),
+      endDate: new Date('2026-12-07'),
+      description: 'PROJECTS.ROOMS.DESCRIPTION',
+      repositoryUrl: 'https://github.com/mcarolinadiaz/multi-company-room',
+      demoUrl: 'https://multi-company-room.vercel.app',
+      stack: [
+        'Next.js',
+        'React',
+        'TypeScript',
+        'Supabase',
+        'PostgreSQL',
+        'Tailwind CSS',
+        'Zod',
+        'Vitest',
+      ],
+      designDecisions: ['ISOLATION', 'OVERLAPS', 'CSV_IMPORT', 'REPORT'].map((decision) => ({
+        title: `PROJECTS.ROOMS.DECISIONS.${decision}.TITLE`,
+        text: `PROJECTS.ROOMS.DECISIONS.${decision}.TEXT`,
+      })),
+    },
+    {
       name: 'Expense Tracker',
       status: PROJECT_STATUS.IN_DEVELOPMENT,
       startDate: new Date('2026-11-01'),
+      endDate: null,
       description: 'PROJECTS.EXPENSE_TRACKER.DESCRIPTION',
       repositoryUrl: 'https://github.com/mcarolinadiaz/expense-tracker',
+      demoUrl: null,
       stack: [
         'Angular',
         'TypeScript',

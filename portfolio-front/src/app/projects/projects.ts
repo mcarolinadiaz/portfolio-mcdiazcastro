@@ -34,7 +34,7 @@ export class Projects {
     const format = this.dateRangeFormatter.format();
     return this.projects.map((project, index) => ({
       project,
-      period: format({ startDate: project.startDate, endDate: null }),
+      period: format({ startDate: project.startDate, endDate: project.endDate }),
       headingId: `${PROJECT_HEADING_ID_PREFIX}${index}`,
       decisionsHeadingId: `${DECISIONS_HEADING_ID_PREFIX}${index}`,
     }));

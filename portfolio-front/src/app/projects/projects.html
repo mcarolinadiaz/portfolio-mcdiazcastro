@@ -30,8 +30,21 @@
 
             <footer class="project-footer">
               <div class="project-actions">
+                @if (project.demoUrl) {
+                  <a
+                    class="button button-primary"
+                    [href]="project.demoUrl"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <app-icon name="external" [size]="18"></app-icon>
+                    {{ 'PROJECTS_PAGE.VIEW_DEMO' | translate }}
+                  </a>
+                }
                 <a
-                  class="button button-primary"
+                  class="button"
+                  [class.button-primary]="!project.demoUrl"
+                  [class.button-outline]="project.demoUrl"
                   [href]="project.repositoryUrl"
                   target="_blank"
                   rel="noopener"
@@ -40,7 +53,12 @@
                   {{ 'PROJECTS_PAGE.VIEW_CODE' | translate }}
                 </a>
               </div>
-              <p class="project-note">{{ 'PROJECTS_PAGE.NOT_PUBLISHED' | translate }}</p>
+              <p class="project-note">
+                {{
+                  (project.demoUrl ? 'PROJECTS_PAGE.DEMO_PASSWORD' : 'PROJECTS_PAGE.NOT_PUBLISHED')
+                    | translate
+                }}
+              </p>
             </footer>
           </div>
 

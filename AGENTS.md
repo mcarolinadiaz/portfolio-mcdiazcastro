@@ -294,3 +294,8 @@ before committing so every file keeps the same formatting.
   the demo password is available on request; without one, "View code" is
   primary and the note says there's no published version yet. Projects are
   listed newest first.
+- 2026-12-07: Technical skills on the Education page include the stacks of
+  the projects as well as the professional experiences
+  (`UserInformationService.getTechnicalSkills()`), so a technology used only
+  in a personal project still shows up. Testing tools follow the side they
+  test (Vitest in Frontend, Pest in Backend) instead of a separate category.

@@ -127,7 +127,6 @@ export class UserInformationService {
       startDate: new Date('2026-11-01'),
       description: 'PROJECTS.EXPENSE_TRACKER.DESCRIPTION',
       repositoryUrl: 'https://github.com/mcarolinadiaz/expense-tracker',
-      license: 'MIT',
       stack: [
         'Angular',
         'TypeScript',

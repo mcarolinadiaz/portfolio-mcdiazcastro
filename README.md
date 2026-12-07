@@ -96,6 +96,6 @@ Both projects use `portfolio-front` as root directory and `dist/portfolio-front/
 
 Project conventions (code style, structure, accessibility and design decisions) are documented in [AGENTS.md](AGENTS.md). Please read it before making changes.
 
-## License
+## Copyright
 
-The source code is licensed under the [MIT License](LICENSE). Personal content (texts about me, the CVs, images and brand assets) is not covered by it and remains all rights reserved; see [LICENSE](LICENSE) for the full list.
+Copyright (c) 2026 María Carolina Díaz. All rights reserved. The source code is public so it can be reviewed, but it may not be reused, copied or redistributed without prior written permission.

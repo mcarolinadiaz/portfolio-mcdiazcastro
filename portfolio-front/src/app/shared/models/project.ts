@@ -11,7 +11,6 @@ export interface Project {
   readonly startDate: Date;
   readonly description: string;
   readonly repositoryUrl: string;
-  readonly license: string;
   readonly stack: readonly string[];
   readonly designDecisions: readonly ProjectDesignDecision[];
 }

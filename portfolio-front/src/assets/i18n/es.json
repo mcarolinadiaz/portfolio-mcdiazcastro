@@ -62,7 +62,7 @@
     "STATUS": {
       "IN_DEVELOPMENT": "En desarrollo"
     },
-    "PUBLIC_CODE": "Código público · Licencia {{license}}",
+    "PUBLIC_CODE": "Código público",
     "VIEW_CODE": "Ver código",
     "NOT_PUBLISHED": "Todavía no tiene una versión publicada para probar.",
     "DESIGN_DECISIONS": "Decisiones de diseño"

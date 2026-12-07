@@ -16,9 +16,7 @@
                 {{ 'PROJECTS_PAGE.STATUS.' + project.status | translate }}
               </li>
               <li class="tag tag-outline">{{ entry.period }}</li>
-              <li class="tag tag-outline">
-                {{ 'PROJECTS_PAGE.PUBLIC_CODE' | translate: { license: project.license } }}
-              </li>
+              <li class="tag tag-outline">{{ 'PROJECTS_PAGE.PUBLIC_CODE' | translate }}</li>
             </ul>
 
             <h2 [id]="entry.headingId" class="project-name">{{ project.name }}</h2>

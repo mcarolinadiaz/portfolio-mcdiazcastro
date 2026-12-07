@@ -276,7 +276,7 @@ before committing so every file keeps the same formatting.
   Experience and Education. Projects live in
   `UserInformationService.getProjects()` with a `PROJECT_STATUS`
   (`core/constants/project-status.ts`); each card shows the status, the start
-  date, the license, the stack, a link to the public repository and the
+  date, that its code is public, the stack, a link to the public repository and the
   design decisions. Freelance work stays in Professional Experience. With
   five nav links the desktop menu needs about 935px, so `$mobile-max` / `BREAKPOINTS.isMobile` moved from 873.98px to
   959.98px.

@@ -20,7 +20,7 @@ describe('Projects', () => {
     const translate = TestBed.inject(TranslateService);
     translate.setTranslation(LANGUAGE.ENGLISH, {
       COMMON: { RANGE_TO: 'to', TO_PRESENT: 'to Present' },
-      PROJECTS_PAGE: { PUBLIC_CODE: 'Public code · {{license}} license' },
+      PROJECTS_PAGE: { PUBLIC_CODE: 'Public code' },
     });
     translate.setTranslation(LANGUAGE.SPANISH, {
       COMMON: { RANGE_TO: 'a', TO_PRESENT: 'al Presente' },
@@ -48,9 +48,9 @@ describe('Projects', () => {
     expect(element().querySelectorAll('article.project').length).toBe(projects.length);
   });
 
-  it('should show when the project started, without dashes, and its license', () => {
+  it('should show when the project started, without dashes, and that its code is public', () => {
     expect(projectTags()).toContain('Nov 2026 to Present');
-    expect(projectTags()).toContain('Public code · MIT license');
+    expect(projectTags()).toContain('Public code');
   });
 
   it('should format the start date in the active language', async () => {

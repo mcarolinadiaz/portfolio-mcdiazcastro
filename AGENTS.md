@@ -299,3 +299,7 @@ before committing so every file keeps the same formatting.
   (`UserInformationService.getTechnicalSkills()`), so a technology used only
   in a personal project still shows up. Testing tools follow the side they
   test (Vitest in Frontend, Pest in Backend) instead of a separate category.
+- 2026-12-07: The project status badge is colored per status through
+  `STATUS_BADGE_CLASS` in `projects.ts`: "In development" keeps the red accent
+  and "Finished" uses the green `--color-success*` tokens (text 5.7:1 on its
+  tint). Add an entry there when a new `PROJECT_STATUS` is added.
